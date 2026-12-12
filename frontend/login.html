@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | SGL PG</title>
+  <meta name="description" content="Secure sign-in and resident account registration for SGL.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@500;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261209-12">
+</head>
+<body data-area="public" data-page="login" data-root="">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <noscript><p class="wrap">Please turn JavaScript on to use the SGL site and view current room information.</p></noscript>
+  <main id="main" class="page" tabindex="-1">
+    <div class="wrap">
+      <section class="auth-card" aria-labelledby="auth-title">
+        <div class="auth-intro">
+          <p class="auth-eyebrow">SGL resident portal</p>
+          <h1 id="auth-title">Account access</h1>
+          <p>Sign in to manage your stay, rent, booking requests and support messages.</p>
+          <div class="auth-points">
+            <div><span>01</span><p>View room and stay details</p></div>
+            <div><span>02</span><p>Track rent and payment status</p></div>
+            <div><span>03</span><p>Send requests to the owner</p></div>
+          </div>
+        </div>
+        <div class="auth-content">
+          <div class="auth-tabs" role="tablist" aria-label="Account access">
+            <button class="auth-tab is-active" id="show-signin" type="button" role="tab" aria-selected="true" aria-controls="login-panel">Sign in</button>
+            <button class="auth-tab" id="show-register" type="button" role="tab" aria-selected="false" aria-controls="register-panel">Create resident account</button>
+          </div>
+          <div class="status-note" id="login-offline" hidden><p><strong>Live sign-in is unavailable.</strong> Start the backend server to use an account. Public branch information is still available.</p></div>
+          <div class="status-note" id="login-signed-in" hidden><p></p></div>
+          <section id="login-panel" role="tabpanel" aria-labelledby="show-signin">
+            <h2>Sign in</h2>
+            <p class="auth-help">For existing resident and owner accounts.</p>
+            <form id="login-form" class="form-stack" novalidate>
+              <label for="login-email">Email address</label>
+              <input id="login-email" name="email" type="email" autocomplete="username" placeholder="name@example.com" required>
+              <label for="login-password">Password</label>
+              <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+              <p class="form-error" id="login-error" role="alert" hidden></p>
+              <button class="btn btn-primary auth-submit" type="submit">Sign in</button>
+            </form>
+            <form id="password-reset-request-form" class="form-stack reset-request-form" novalidate>
+              <h3>Forgot your password?</h3>
+              <label for="reset-request-email">Email address</label>
+              <input id="reset-request-email" name="email" type="email" autocomplete="username" required>
+              <p class="form-error" id="reset-request-error" role="alert" hidden></p>
+              <p class="form-success" id="reset-request-success" role="status" hidden></p>
+              <button class="btn btn-secondary btn-small" type="submit">Email a reset link</button>
+            </form>
+            <p class="auth-footnote">New resident? Choose <strong>Create resident account</strong>.</p>
+          </section>
+          <section id="register-panel" role="tabpanel" aria-labelledby="show-register" hidden>
+            <h2>Create resident account</h2>
+            <p class="auth-help">Create an account to request a room and manage your stay.</p>
+            <form id="register-form" class="form-stack" novalidate>
+              <label for="register-name">Full name</label>
+              <input id="register-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+              <label for="register-email">Email address</label>
+              <input id="register-email" name="email" type="email" autocomplete="email" required>
+              <label for="register-phone">Phone <span class="optional-label">Optional</span></label>
+              <input id="register-phone" name="phone" type="tel" autocomplete="tel" maxlength="20">
+              <label for="register-password">Password</label>
+              <input id="register-password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+              <p class="auth-help">Use at least 8 characters.</p>
+              <p class="form-error" id="register-error" role="alert" hidden></p>
+              <button class="btn btn-primary auth-submit" type="submit">Create account</button>
+            </form>
+            <p class="auth-footnote">Owner accounts are created by the system administrator.</p>
+          </section>
+          <div class="status-note" id="preview-links" hidden>
+            <p>Preview mode is available while the backend is offline.</p>
+            <div class="role-links"><a class="btn btn-secondary btn-small" href="resident/index.html">Resident preview</a><a class="btn btn-secondary btn-small" href="admin/index.html">Owner preview</a></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/sample-data.js"></script>
+  <script src="assets/js/data.js?v=20261209-5"></script>
+  <script src="assets/js/app.js?v=20261209-10"></script>
+  
+<script src="assets/js/chatbot.js?v=20261209-2"></script></body>
+</html>

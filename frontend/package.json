@@ -1,0 +1,13 @@
+{
+  "name": "sgl-pg-rental-management-browser-tests",
+  "private": true,
+  "scripts": {
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "format": "prettier --write assets/js/features.js assets/js/features/*.js tests/*.js playwright.config.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "prettier": "^3.8.3"
+  }
+}

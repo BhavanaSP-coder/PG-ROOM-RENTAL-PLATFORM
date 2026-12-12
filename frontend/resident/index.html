@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resident dashboard | SGL PG</title>
+  <meta name="description" content="The resident dashboard: your room and rent.">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@500;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261209-11">
+</head>
+<body data-area="resident" data-page="dashboard" data-root="../">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <noscript><p class="wrap">Please turn JavaScript on to use the SGL site and view current room information.</p></noscript>
+  <main id="main" class="page" tabindex="-1">
+    <div class="wrap">
+      <div class="dash-head">
+        <div>
+          <h1>Welcome back</h1>
+          <p class="lede muted">Your room, rent and notices in one place.</p>
+        </div>
+        <span class="tag" id="data-source">Connection unavailable</span>
+      </div>
+      <div class="resident-grid" id="resident-stay"></div>
+      <div id="dashboard-actions" class="dashboard-actions" aria-live="polite"></div>
+      <div class="later-grid">
+        <section class="later"><h3><a href="requests.html">Requests & visitors</a></h3><p>Request repairs, leave, room changes and visitor access.</p><span class="tag">Open workspace</span></section>
+        <section class="later"><h3><a href="announcements.html">Announcements</a></h3><p>Notices for your branch will appear here.</p><span class="tag">Open workspace</span></section>
+        <section class="later"><h3><a href="profile.html">My profile</a></h3><p>Update your phone and emergency contact details.</p><span class="tag">Contact details</span></section>
+        <section class="later"><h3><a href="help.html">Help center</a></h3><p>Ask the owner for help and follow the reply.</p><span class="tag">Open workspace</span></section>
+        <section class="later"><h3><a href="payments.html">Payment history</a></h3><p>Every rent payment, with receipts.</p><span class="tag">Open workspace</span></section>
+        <section class="later"><h3><a href="../booking.html">Renew your stay</a></h3><p>Extend your stay before your move-out date.</p><span class="tag">Open workspace</span></section>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/sample-data.js"></script>
+  <script src="../assets/js/data.js?v=20261209-5"></script>
+  <script src="../assets/js/portal.js?v=20261209-7"></script>
+  <script src="../assets/js/app.js?v=20261209-9"></script>
+  
+<script src="../assets/js/chatbot.js?v=20261209-2"></script></body>
+</html>

@@ -1,0 +1,15 @@
+# Backend packages. Install with:  pip install -r requirements.txt
+# Versions are pinned to the ones the tests were run with.
+
+fastapi==0.143.0         # web framework for the REST API
+uvicorn==0.54.0          # runs the FastAPI app
+sqlalchemy==2.1.4        # database tables and queries (SQLite now, PostgreSQL later)
+pydantic==2.14.1         # checks incoming data (installed with FastAPI; pinned here)
+email-validator==2.3.0   # checks email addresses
+python-dotenv==1.2.4     # reads backend/.env
+bcrypt==5.0.0            # password hashing
+Pillow==11.3.0           # inspect and verify uploaded image files
+
+# Tests
+pytest==9.1.1
+httpx2==2.13.1           # used by FastAPI's test client

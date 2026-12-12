@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weekly food menu | SGL PG</title>
+  <meta name="description" content="The weekly food menu for SGL PG residents.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@500;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261209-11">
+</head>
+<body data-area="public" data-page="menu" data-root="">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main" class="page food-menu-page" tabindex="-1">
+    <div class="wrap">
+      <section class="food-menu-intro" aria-labelledby="menu-title">
+        <div>
+          <p class="menu-eyebrow">SGL · Both branches</p>
+          <h1 id="menu-title">This week at the table</h1>
+          <p class="lede">Explore breakfast, lunch and dinner options for every day of the week.</p>
+        </div>
+        <div class="menu-status-stamp"><span aria-hidden="true">✳</span><div><strong>Weekly menu</strong><small>Both branches</small></div></div>
+      </section>
+      <section class="menu-policy" aria-label="Food schedule">
+        <span class="menu-policy-icon" aria-hidden="true">✓</span>
+        <p><strong>Three meals every day.</strong> Vegetarian options are served daily. Non-veg options are available on <strong>Wednesday and Sunday</strong>.</p>
+      </section>
+      <section aria-labelledby="weekly-menu-title">
+        <div class="menu-section-heading"><div><p class="menu-eyebrow">Monday to Sunday</p><h2 id="weekly-menu-title">The weekly menu</h2></div><label class="menu-branch-select">Branch<select id="menu-branch" aria-label="Choose branch"></select></label></div>
+        <div class="weekly-menu-grid" id="weekly-menu"></div>
+      </section>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js?v=20261209-5"></script>
+  <script src="assets/js/app.js?v=20261209-9"></script>
+  
+  <script src="assets/js/menu.js?v=20261209-3"></script>
+<script src="assets/js/chatbot.js?v=20261209-2"></script></body>
+</html>
